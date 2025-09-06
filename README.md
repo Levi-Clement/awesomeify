@@ -12,6 +12,6 @@ Great for CLI splash messages or making important logs easy to find.
 # Installation
 
 ```bash
-git clone https://github.com/username/awesomeify.git
+git clone https://github.com/Levi-Clement/awesomeify.git
 cd awesomeify
 pip install -r requirements.txt
